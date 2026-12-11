@@ -1,0 +1,4 @@
+# PyInstaller outputs and verification reports (never committed)
+build/
+dist/
+__pycache__/
