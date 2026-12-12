@@ -13,7 +13,7 @@ Waveform / VCO → Transmitter → Propagation & targets → Receiver → Mixer 
 > All outputs are **synthetic**: the simulator is an educational and design tool, not a measurement.
 > Scene, filter and hardware values in the examples are *example* values, not laboratory specifications.
 
-Developed by **Diego Sebastián Rojas Godoy** (PUCP) as part of radar biosensing research with Prof. Edgar Urco.
+Developed by **Diego Sebastián Rojas Godoy** (PUCP) as part of radar biosensing research with Prof. Miguel E. Urco.
 
 ---
 
